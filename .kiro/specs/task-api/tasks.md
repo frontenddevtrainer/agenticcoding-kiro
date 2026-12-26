@@ -12,8 +12,8 @@ Build a small in-memory REST API for tasks using only Node.js built-in modules. 
   - [x] 1.2. Create the directory structure: `src/` and `test/`
     _Requirements: 5.3_
 
-- [ ] 2. Implement the Task Store
-  - [ ] 2.1. Create `src/store.js` with a module-level `tasks` array and `nextId` counter; export `getAll()`, `create(title)`, and `update(id, fields)`
+- [x] 2. Implement the Task Store
+  - [x] 2.1. Create `src/store.js` with a module-level `tasks` array and `nextId` counter; export `getAll()`, `create(title)`, and `update(id, fields)`
     _Requirements: 1.1, 2.1, 3.1_
 
 - [ ] 3. Implement request handlers
